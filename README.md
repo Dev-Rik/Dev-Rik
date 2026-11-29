@@ -15,7 +15,7 @@
 
 **🔭 Currently:** Software Engineer II @ RayVector & Ex-Software Developer @ Selegic  
 <br>
-**📍 Location:** Kolkata, India  
+**📍 Location:** Bengaluru, India  
 
 ---
 
